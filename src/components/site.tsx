@@ -137,7 +137,7 @@ export function InquiryForm({ kind = "Project" }: { kind?: "Project" | "Tender" 
         e.preventDefault();
         const fd = Object.fromEntries(new FormData(e.currentTarget));
         const r = schema.safeParse(fd);
-        if (!r.success) return setError(r.error.issues[0].message);
+        if (!r.success) return setError(r.error.issues[0]?.message ?? "Please check the form");
         setError("");
         const text = `${kind} inquiry – Thapa Group\nName: ${r.data.name}\nPhone: ${r.data.phone}\nType: ${r.data.type}\n\n${r.data.message}`;
         window.open(`${WHATSAPP}?text=${encodeURIComponent(text)}`, "_blank");
