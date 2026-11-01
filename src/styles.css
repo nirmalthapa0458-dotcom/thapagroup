@@ -78,3 +78,22 @@
 @utility stripe-accent {
   background: repeating-linear-gradient(-45deg, var(--primary) 0 12px, var(--navy) 12px 24px);
 }
+
+@utility btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  background: var(--primary); color: var(--primary-foreground);
+  padding: .7rem 1.4rem; border-radius: var(--radius); font-weight: 600; font-size: .875rem;
+  transition: filter .2s;
+  &:hover { filter: brightness(1.08); }
+}
+@utility btn-outline-light {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border: 1px solid color-mix(in oklab, var(--navy-foreground) 50%, transparent); color: var(--navy-foreground);
+  padding: .7rem 1.4rem; border-radius: var(--radius); font-weight: 600; font-size: .875rem;
+  &:hover { background: color-mix(in oklab, var(--navy-foreground) 10%, transparent); }
+}
+@utility field {
+  width: 100%; border: 1px solid var(--input); background: var(--background);
+  border-radius: var(--radius); padding: .65rem .8rem; font-size: .9rem;
+  &:focus { outline: 2px solid var(--ring); outline-offset: 1px; }
+}
