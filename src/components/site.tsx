@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import { z } from "zod";
 import { Menu, X, Phone, Mail, MapPin } from "lucide-react";
-import logo from "@/assets/tgmc-logo.png.asset.json";
+const logo = { url: "/favicon.png" };
 
 export const COMPANY = {
   name: "Thapa Group Multipurpose Company",
